@@ -15,7 +15,7 @@ I'm a second-year Computer Science Specialist at University of Toronto (UofT). I
 
 **Tools:** Claude, Microsoft Copilot, Git/GitHub, VS Code, Excel, Power BI
 
-## 💌 Contact
+## 📧 Contact
 
-* 📧 keerthipawaronline@gmail.com
-* 💼 [LinkedIn](https://www.linkedin.com/in/keerthi-pawar-m/)
+* 📬 keerthipawaronline@gmail.com
+* 🔗 [LinkedIn](https://www.linkedin.com/in/keerthi-pawar-m/)
