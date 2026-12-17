@@ -11,8 +11,8 @@ I'm a second-year Computer Science Specialist at University of Toronto (UofT). I
 
 ## 🛠️ Toolkit
 
-Languages: Python (Pandas, Scrapy, Tkinter), Java, JavaScript, R, SQL, HTML/CSS
-Tools: Claude, Microsoft Copilot, Git/GitHub, VS Code, Excel, Power BI
+**Languages:** Python (Pandas, Scrapy, Tkinter), Java, JavaScript, R, SQL, HTML/CSS
+**Tools:** Claude, Microsoft Copilot, Git/GitHub, VS Code, Excel, Power BI
 
 ## 💌 Contact
 
